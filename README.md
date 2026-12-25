@@ -23,10 +23,11 @@ Pasting the file runs its instructions as a prompt; it does not install a skill.
 
 ### Install in an assistant that supports Agent Skills
 
-1. Download the `build-your-own-lookout` directory containing `SKILL.md`.
-2. Follow your assistant's documented skill installation or import process. Some tools expect a skill directory, others a ZIP or a platform-specific location.
-3. Keep the directory name `build-your-own-lookout`: it matches the skill's metadata.
-4. Ask: **"Use build-your-own-lookout to help me build my personal intelligence agent."**
+1. On the repository page, choose **Code → Download ZIP**, then extract the archive.
+2. Rename the extracted `build-your-own-lookout-main` directory to **`build-your-own-lookout`**. It contains `SKILL.md` and `README.md`.
+3. Follow your assistant's documented skill installation or import process. Some tools expect a skill directory, others a ZIP or a platform-specific location. If a ZIP is required, repackage the renamed directory according to those instructions.
+4. Keep the directory name `build-your-own-lookout`: it matches the skill's metadata.
+5. Ask: **"Use build-your-own-lookout to help me build my personal intelligence agent."**
 
 Installation and invocation differ by platform. This repository does not install anything automatically or grant tool permissions.
 
